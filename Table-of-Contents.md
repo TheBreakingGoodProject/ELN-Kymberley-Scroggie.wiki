@@ -1,5 +1,3 @@
-# Table of Contents
-
 ### Project: Open Source Mycetoma
 
 [Experiment 1](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/1)
