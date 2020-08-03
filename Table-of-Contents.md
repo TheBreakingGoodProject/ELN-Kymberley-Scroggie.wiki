@@ -1,5 +1,3 @@
-### Welcome to the Kymberley Scroggie's ELN!
-
 # Table of Contents
 
 ### Project: Open Source Mycetoma
