@@ -1,0 +1,1 @@
+Unless otherwise stated, all content in this ELN is governed by a Creative Commons CC-BY-4.0 licence
