@@ -5,13 +5,16 @@
 
 # [Projects](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects?type=classic)
 [Open Source Mycetoma Series 1](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-1)
-* sdefad
+* subpages
 
 [Open Source Mycetoma Series 2](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-2)
+* subpages
 
 [Breaking Good 2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP)
+* subpages
 
 [Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
+* subpages
 
 # Indexing
 [Compound IDs](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Compound-IDs)
