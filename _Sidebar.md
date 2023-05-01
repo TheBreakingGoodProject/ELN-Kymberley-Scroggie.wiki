@@ -12,5 +12,5 @@
 
 [Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
 
-#Indexing
+# Indexing
 [Compound IDs](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Compound-IDs)
