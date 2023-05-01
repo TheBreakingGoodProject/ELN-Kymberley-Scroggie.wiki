@@ -5,4 +5,4 @@
 
 [2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP)
 
-[2022 DDI x BG Workshop]()
+[2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
