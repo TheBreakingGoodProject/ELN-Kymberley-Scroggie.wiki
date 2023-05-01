@@ -1,5 +1,6 @@
 # [Home page](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki)
-[Open Source Mycetoma] (https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Open-Source-Mycetoma)
+[Open Source Mycetoma](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Open-Source-Mycetoma)
+
 [The Breaking Good Project](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/The-Breaking-Good-Project)
 
 # [Projects](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects?type=classic)
