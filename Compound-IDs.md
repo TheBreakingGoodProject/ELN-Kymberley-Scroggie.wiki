@@ -1,4 +1,4 @@
-List of all the compounds and their IDs for each project
+This page contains a list of all the compounds and their IDs for each project in this ELN
 
 ### Open Source Mycetoma Series 1
 
