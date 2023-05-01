@@ -1,1 +1,5 @@
 Welcome to the wiki for Kymberley Scroggie's ELN!
+
+This ELN contains experiments conducted for [The Breaking Good Project](https://www.breakinggoodproject.com/) - an international citizen science initiative that empowers members of the public to be active researchers in projects that will improve human health, and contributions to the [Open Source Mycetoma](https://github.com/OpenSourceMycetoma) - a open science project working to find a novel treatment to eumycetoma. `put in more info on BG and Open source mycetoma`
+
+The best way to find a relevant ELN entry is to head to the [Compound ID Master page](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Compound-IDs) where you can view compounds, their identifiers, which project they belongs to and all the ELN entries for it. 
