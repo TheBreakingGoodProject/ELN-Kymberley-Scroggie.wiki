@@ -2,7 +2,7 @@ In 2021 the 1st year Special Studies Program (SSP) cohort at The University of S
 
 The 2021 cohort worked on the synthesis of the compounds shown below following the [general synthesis route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route). Students completed steps 1-3 and characterisation over 5 weeks. Their laboratory notebooks can be found `here`. Only the final compounds were characterised. As part of the training for demonstrators, they also synthesised compounds which were contributed to the project. Students and demonstrators were provided with the α-bromoketones and the synthesis of these are stored here in this ELN along with any syntheses of any final compounds that were repeated outside of the class.
 
-Figure 1: Compounds contributed to Open Source Mycetoma by students and demonstrators of the 2021 1st year SSP cohort.
+**Figure 1:** Compounds contributed to Open Source Mycetoma by students and demonstrators of the 2021 1st year SSP cohort.
 
 <img width="500" src="https://user-images.githubusercontent.com/61669512/122866405-37704c80-d36b-11eb-8ef2-1adaa94263e2.png">
 
