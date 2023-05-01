@@ -1,7 +1,7 @@
 # [Home](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki)
-[Open Source Mycetoma](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Open-Source-Mycetoma)
-
 [The Breaking Good Project](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/The-Breaking-Good-Project)
+
+[Open Source Mycetoma](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Open-Source-Mycetoma)
 
 # [Projects](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects?type=classic)
 [Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
