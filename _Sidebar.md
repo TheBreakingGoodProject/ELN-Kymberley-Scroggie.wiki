@@ -5,6 +5,6 @@
 
 [Open Source Mycetoma Series 2](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-2)
 
-[2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP)
+[Breaking Good 2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP)
 
-[2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
+[Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
