@@ -4,7 +4,7 @@ This ELN contains experiments conducted for [The Breaking Good Project](https://
 
 The work in this ELN is broken down into a project. There are 4 projects:
 1. Breaking Good 2022 DDI x BG Workshop
-2. Breaking Good 2021 SSPOpen Source Mycetoma Series 2
+2. Breaking Good 2021 SSP
 3. Open Source Mycetoma Series 1
 4. Open Source Mycetoma Series 2
 
