@@ -1,5 +1,5 @@
 # Projects
-[Open Source Mycetoma Series 1]()
+[Open Source Mycetoma Series 1](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-1)
 
 [Open Source Mycetoma Series 2](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-2)
 
