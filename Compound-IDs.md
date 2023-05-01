@@ -18,7 +18,7 @@ This page contains a list of all the compounds, their IDs, associated project an
 |  |  |  |  |
 |  |  |  |  |
 
-### 2021 SSP
+### Breaking Good 2021 SSP
 
 | Compound ID | Chemical Structure | Project | ELN Entries|
 | :---: | :---: | :---: | :---: |
@@ -27,7 +27,7 @@ This page contains a list of all the compounds, their IDs, associated project an
 |  |  |  |  |
 |  |  |  |  |
 
-### 2022 DDI x BG Workshop
+### Breaking Good 2022 DDI x BG Workshop
 
 | Compound ID | Chemical Structure | Project | ELN Entries|
 | :---: | :---: | :---: | :---: |
