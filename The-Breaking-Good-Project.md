@@ -1,4 +1,5 @@
-`Add BG logo`
+
+![](https://images.squarespace-cdn.com/content/v1/5b468eb68f5130fb4890a894/1538736921649-QCOXRJ4U3VMKHZWB5J85/WEBSITE-bg-horizontal-2000px-wide.png?format=500w)
 
 The Breaking Good Project is an international citizen science initiative that empowers members of the public to be active researchers in projects that will improve human health. Breaking Good has two arms; a synthesis, laboratory-based arm and an online social sciences-based arm.
 
