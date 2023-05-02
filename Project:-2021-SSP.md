@@ -8,8 +8,8 @@ _**Figure 1:** Compounds contributed to Open Source Mycetoma (and their ID) by s
 
 For an explanation on identifiers for Open Source Mycetoma see [here](https://github.com/OpenSourceMycetoma/MycetOS-Tech-Ops/wiki/The-Molecule-Numbering-Convention).
 
-Students and demonstrators were provided with the α-bromoketones. These were synthesised by Kymberley, Julius Adamson (PhD candidate at The University of Sydney) and Nicholas Smith (PhD candidate at The University of Sydney) and the synthesis of those by Kymberley are stored here in this ELN along with any syntheses of any final compounds that were repeated outside of the class. A list of the compounds relevant to this project can be found on the [Compound IDs page](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Compound-IDs). You can find links to the ELN entries from the [2021 SSP project board](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects/3)
+Students and demonstrators were provided with the α-bromoketones. These were synthesised by Kymberley, Julius Adamson (PhD candidate at The University of Sydney) and Nicholas Smith (PhD candidate at The University of Sydney) and the synthesis of those by Kymberley are stored here in this ELN along with any syntheses of any final compounds that were repeated outside of the class. A list of the compounds relevant to this project can be found on the [Compound IDs page](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Compound-IDs). You can find links to the ELN entries from the [2021 SSP project board](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects/3).
 
-`Add in figure`
+<img width="750" src="https://user-images.githubusercontent.com/61669512/235607772-5ea15a7c-7d4c-43ee-bd22-d50c4e439a65.png">
 
 _**Figure 2.** α-bromoketones and 2-aminothiazoles from the 2021 SSP project whose synthesis is stored in this ELN_
