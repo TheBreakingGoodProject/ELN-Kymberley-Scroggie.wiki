@@ -4,7 +4,7 @@ The 2021 cohort worked on the synthesis of the compounds shown below in figure 1
 
 <img width="750" src="https://user-images.githubusercontent.com/61669512/235588711-76b1ce46-b322-4520-bd3a-1896a14d97bf.png">
 
-_**Figure 1:** Compounds contributed to Open Source Mycetoma (and their ID) by students and demonstrators of the 2021 1st year SSP cohort._
+_**Figure 1.** Compounds contributed to Open Source Mycetoma (and their ID) by students and demonstrators of the 2021 1st year SSP cohort._
 
 For an explanation on identifiers for Open Source Mycetoma see [here](https://github.com/OpenSourceMycetoma/MycetOS-Tech-Ops/wiki/The-Molecule-Numbering-Convention).
 
