@@ -12,4 +12,4 @@ Students and demonstrators were provided with the α-bromoketones. These were sy
 
 <img width="750" src="https://user-images.githubusercontent.com/61669512/235607772-5ea15a7c-7d4c-43ee-bd22-d50c4e439a65.png">
 
-_**Figure 2.** α-bromoketones and 2-aminothiazoles from the 2021 SSP project whose synthesis is stored in this ELN_
+_**Figure 2.** α-bromoketones and 2-aminothiazoles from the 2021 SSP project whose synthesis is stored in this ELN._
