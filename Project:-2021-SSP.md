@@ -1,6 +1,6 @@
 In 2021 the 1st year Special Studies Program (SSP) cohort at The University of Sydney completed a laboratory practical to synthesis molecules that were contributed to Series 2 of Open Source Mycetoma. For more information on how Series 2 came to be, see Open Source Mycetoma's Series 2 [Wiki page](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-2).
 
-The 2021 cohort worked on the synthesis of the compounds shown below in figure 1 following the [general synthesis route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route). Students completed steps 1-3 and characterisation over 5 weeks. Their laboratory notebooks can be found `here`. Only the final compounds were characterised. As part of the training for demonstrators, they also synthesised compounds which were contributed to the project.
+The 2021 cohort worked on the synthesis of the compounds shown below in figure 1 following the [general synthesis route](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/General-Synthesis-Route). Students completed steps 1-3 and characterisation over 5 weeks. Only the final compounds were characterised. As part of the training for demonstrators, they also synthesised compounds which were contributed to the project.
 
 **Figure 1:** Compounds contributed to Open Source Mycetoma by students and demonstrators of the 2021 1st year SSP cohort.
 
