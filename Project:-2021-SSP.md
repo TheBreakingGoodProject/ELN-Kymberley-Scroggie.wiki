@@ -6,7 +6,7 @@ The 2021 cohort worked on the synthesis of the compounds shown below in figure 1
 
 <img width="500" src="https://user-images.githubusercontent.com/61669512/122866405-37704c80-d36b-11eb-8ef2-1adaa94263e2.png">
 
-Students and demonstrators were provided with the α-bromoketones. These were synthesised by Kymberley, Julius Adamson (PhD candidate at The University of Sydney) and Nicholas Smith (PhD candidate at The University of Sydney) and the synthesis of those by Kymberley are stored here in this ELN along with any syntheses of any final compounds that were repeated outside of the class. You can find links to the ELN entries from the [2021 SSP project board](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects/3)
+Students and demonstrators were provided with the α-bromoketones. These were synthesised by Kymberley, Julius Adamson (PhD candidate at The University of Sydney) and Nicholas Smith (PhD candidate at The University of Sydney) and the synthesis of those by Kymberley are stored here in this ELN along with any syntheses of any final compounds that were repeated outside of the class. A list of the compounds relevant to this project can be found on the [Compound IDs page](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Compound-IDs). You can find links to the ELN entries from the [2021 SSP project board](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects/3)
 
 **Figure 2.** α-bromoketones and 2-amionthiazoles from the 2021 SSP project whose synthesis is stored in this ELN
 
