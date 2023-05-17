@@ -6,7 +6,7 @@ The 2021 cohort worked on the synthesis of the compounds shown below in Figure 1
 
 <img width="750" src="https://user-images.githubusercontent.com/61669512/235588711-76b1ce46-b322-4520-bd3a-1896a14d97bf.png">
 
-_**Figure 1. Compounds contributed to Open Source Mycetoma (and their ID) by students and demonstrators of the 2021 1st year SSP cohort.**_
+**Figure 1. Compounds contributed to Open Source Mycetoma (and their ID) by students and demonstrators of the 2021 1st year SSP cohort.**
 
 For an explanation on identifiers for Open Source Mycetoma see [here](https://github.com/OpenSourceMycetoma/MycetOS-Tech-Ops/wiki/The-Molecule-Numbering-Convention).
 
@@ -14,13 +14,13 @@ Students and demonstrators were provided with the α-bromoketones. These were sy
 
 <img width="750" src="https://user-images.githubusercontent.com/61669512/235607772-5ea15a7c-7d4c-43ee-bd22-d50c4e439a65.png">
 
-_**Figure 2. α-bromoketones and 2-aminothiazoles from the 2021 SSP project whose synthesis is stored in this ELN._**
+**Figure 2. α-bromoketones and 2-aminothiazoles from the 2021 SSP project whose synthesis is stored in this ELN.**
 
 ## Biological evaluation
 
 None of the compound synthesis gave better activity than the hit compound (Table 1).
 
-_**Table 1: Activity against _Madurella mycetomatis_ in _in vitro_ growth studies. Results presented as percentage of growth where 0 represents complete inhibition and 100 represents no inhibition.**_
+**Table 1: Activity against _Madurella mycetomatis_ in _in vitro_ growth studies. Results presented as percentage of growth where 0 represents complete inhibition and 100 represents no inhibition.**
 
 <img width="800" src="https://user-images.githubusercontent.com/61669512/138999985-21e461d5-a78b-4c50-9c42-6d5e1a677502.png">
 
