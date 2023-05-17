@@ -14,8 +14,4 @@ Two of these compounds, MYSO_00315_00_01 and MYOS_00316_00_01, showed comparativ
 
 **Table 2: Activity against _Madurella mycetomatis_ in _in vitro_ growth studies. Results presented as percentage of growth where 0 represents complete inhibition and 100 represents no inhibition.**
 
-<img width ="800" src="https://user-images.githubusercontent.com/61669512/203672174-a418943f-276d-477e-9d2d-a5296ba8b709.png">
-
-`**Please note that the MYOS numbers for 3-trifluoro and 4trifluoro are the wrong way around - this will be updated shortly**`
-
-`**3-trifluoro should be MYOS_00317_00_01 and 4-trifluoro should be MYOS_00316_00_01**`
+<img width ="700" src="https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/assets/61669512/a9166802-fcfa-4c99-9d92-e49d1347ae8a">
