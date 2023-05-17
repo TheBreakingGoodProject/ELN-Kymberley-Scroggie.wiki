@@ -11,7 +11,6 @@
 * subpages
 
 [Open Source Mycetoma Series 1](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-1)
-* subpages
 
 [Open Source Mycetoma Series 2](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-2)
 * subpages
