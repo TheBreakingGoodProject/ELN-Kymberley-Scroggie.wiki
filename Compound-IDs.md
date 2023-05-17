@@ -40,10 +40,16 @@ This page contains a list of all the compounds, their IDs, associated project an
 
 ### Open Source Mycetoma Series 2
 
-| Compound ID | Chemical Structure | Project | ELN Entries|
-| :---: | :---: | :---: | :---: |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
+| Compound ID | Chemical Structure | ELN Entries|
+| :---: | :---: | :---: |
+| KRS_008 | <img width="100" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/526a1eb8-1ced-457b-829d-9ec649af76a8"> | [KRS_008_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/14), [KRS_008_002, 003 and 004](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/15), [KRS_008_005](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/17) |
+| KRS_019 | <img width="125" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/bb00830d-77d2-4881-a025-5b79c0dbd18c"> | [KRS_019_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/25), [KRS_019_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/26), [KRS_019_003](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/28) |
+| KRS_020 & KRS_026 | <img width="100" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/f88e99ad-a64b-4735-ac70-15dc8a665e5e"> | [KRS_020_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/29), [KRS_026_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/34), [KRS_026_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/36) |
+| KRS_021 | <img width="170" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/1011d506-2e0c-4dae-a509-c63ce68da11a"> | [KRS_021_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/35), [KRS_021_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/37) |
+| KRS_025 | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/10e3ff77-0e74-49b7-a2f2-216861da83f3"> | [KRS_025_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/32), [KRS_025_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/33) |
+| KRS_033 | <img width="100" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/eeb30795-6e20-48f3-9d82-47c804488769"> | [KRS_033_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/46), [KRS_033_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/52), [KRS_033_003](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/56) |
+| KRS_034 | <img width="100" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/6b1b9ab5-4a7d-436e-860e-f7b0d8e0c1e0"> | [KRS_034_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/50), [KRS_034_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/60) |
+| KRS_035 | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/a52cfad1-5692-4e7e-8e4a-3377dbbdc57b"> | [KRS_035_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/51), [KRS_035_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/57), [KRS_019_003](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/28)  |
+| KRS_038 | <img width="200" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/4304be21-35f0-4ea9-abd1-a918e6181a26"> | [KRS_038_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/58) |
+| KRS_039 | <img width="200" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/8d5a2030-45d9-4440-8a50-f1b5144e117e"> | [KRS_039_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/61) |
+| KRS_040 | <img width="200" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/a6f5a014-1d40-4fe5-b47e-d368dd71f9fd"> | [KRS_040_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/59) |
