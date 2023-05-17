@@ -5,7 +5,6 @@
 
 # [Projects](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/projects?type=classic)
 [Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop)
-* subpages
 
 [Breaking Good 2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP)
 
