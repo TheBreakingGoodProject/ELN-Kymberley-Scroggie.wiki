@@ -8,7 +8,6 @@
 * subpages
 
 [Breaking Good 2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP)
-* subpages
 
 [Open Source Mycetoma Series 1](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-1)
 
