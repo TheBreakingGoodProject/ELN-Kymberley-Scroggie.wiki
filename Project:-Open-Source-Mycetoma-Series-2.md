@@ -16,4 +16,4 @@ It also includes the synthesis of ortho, meta and para tolyl analogues of the hi
 
 **Figure 2: Structures of the ortho (KRS_038), meta (KRS_039) and para (KRS_040) analogues of MMV006357**
 
-Structure activity relationships for this series have been explored in both the projects [Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop) and [Breaking Good 2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP).
+Structure activity relationships for this series have further been explored in both the projects [Breaking Good 2022 DDI x BG Workshop](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2022-DDI-x-BG-Workshop) and [Breaking Good 2021 SSP](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-2021-SSP).
