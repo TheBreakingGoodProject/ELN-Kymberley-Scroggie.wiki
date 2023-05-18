@@ -2,12 +2,18 @@ This page contains a list of all the compounds, their IDs, associated project an
 
 ### Breaking Good 2022 DDI x BG Workshop
 
-| Compound ID | Chemical Structure | Project | ELN Entries|
-| :---: | :---: | :---: | :---: |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Compound ID | Chemical Structure | ELN Entries|
+| :---: | :---: | :---: |
+| 2022_BG_1A | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/e769fbac-0493-4b51-a54d-29ab86022723"> | [2022_BG_1A_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/77), [2022_BG_1A_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/81) |
+| 2022_BG_1B | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/971f30f5-60d6-48f8-b795-6fb544eb1001"> | [2022_BG_1B_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/79) |
+| 2022_BG_1C | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/95ef4f03-e73c-4f64-ba53-e7f59ca1a531"> | [2022_BG_1C_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/82), [2022_BG_1C_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/90) |
+| 2022_BG_1D | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/0c63dddf-27c8-4734-a89b-bd0ea1c74d42"> | [2022_BG_1D_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/83), [2022_BG_1D_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/91) |
+| 2022_BG_1E | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/5bc9bfe8-0dc5-4a99-83de-7b02d1c88e54"> | [2022_BG_1E_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/84), [2022_BG_1E_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/92), [2022_BG_1E_003](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/113) |
+| 2022_BG_1F | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/c983ccfd-2a68-4793-bf98-8742499327a2"> | [2022_BG_1F_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/85), [2022_BG_1F_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/93) |
+| 2022_BG_1G | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/f6d1dcab-f45d-4223-a87e-167a86412bd1"> | [2022_BG_1G_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/86), [2022_BG_1G_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/108) |
+| 2022_BG_1H | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/cea6f57b-50d0-47ae-af22-48a74a73b751"> | [2022_BG_1H_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/87), [2022_BG_1H_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/110) |
+| 2022_BG_1I | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/d58564ca-2f47-4ae8-80eb-87b6b8a283d3"> | [2022_BG_1I_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/88), [2022_BG_1I_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/105) |
+| 2022_BG_1J | <img width="150" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/4e208925-d4a7-41c9-9596-f5363036d212"> | [2022_BG_1J_001](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/89), [2022_BG_1J_002](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/95) |
 
 ### Breaking Good 2021 SSP
 
@@ -21,9 +27,9 @@ This page contains a list of all the compounds, their IDs, associated project an
 | KRS_029 | <img width="100" src="https://user-images.githubusercontent.com/61669512/235605809-6835aa7c-08fc-4be6-91f3-1b30a12f4c9e.png"> |[KRS_029_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/41)  |
 | KRS_030 | <img width="100" src="https://user-images.githubusercontent.com/61669512/235605821-2904fa2e-a4dd-48d6-9369-3dbefca7c72b.png"> | [KRS_030_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/42) |
 | KRS_031 | <img width="140" src="https://user-images.githubusercontent.com/61669512/235605832-6e196445-1673-45b0-8ec6-36f41ffcf524.png"> | [KRS_031_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/43) |
-| KRS_032 | <img width="190" src="https://user-images.githubusercontent.com/61669512/235605848-0afc191b-c6c3-441f-8c7a-f467d972dbd1.png"> | [KRS_032_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/45) |
+| KRS_032 | <img width="195" src="https://user-images.githubusercontent.com/61669512/235605848-0afc191b-c6c3-441f-8c7a-f467d972dbd1.png"> | [KRS_032_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/45) |
 | KRS_036 | <img width="150" src="https://user-images.githubusercontent.com/61669512/235605854-f539029c-c0a6-4909-99bd-45ef32d3c3d9.png"> | [KRS_036_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/53), [KRS_036_003]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/54) _*Error in naming - only second repeat but data all named with KRS_036_003 so not updated_ |
-| KRS_037 | <img width="210" src="https://user-images.githubusercontent.com/61669512/235605861-074d4833-3da5-4f88-8237-7b2dfacba705.png"> | [KRS_037_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/55) |
+| KRS_037 | <img width="215" src="https://user-images.githubusercontent.com/61669512/235605861-074d4833-3da5-4f88-8237-7b2dfacba705.png"> | [KRS_037_001]( https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/issues/55) |
 
 ### Open Source Mycetoma Series 1
 
