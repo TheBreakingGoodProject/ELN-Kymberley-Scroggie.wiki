@@ -1,4 +1,4 @@
-This page contains a list of all the compounds, their IDs, associated project and links to ELN entries.
+This page contains tables of all the compounds found in this ELN, their IDs, and links to ELN entries. They are organised based on the project that they are associated with.
 
 ### Breaking Good 2022 DDI x BG Workshop
 
