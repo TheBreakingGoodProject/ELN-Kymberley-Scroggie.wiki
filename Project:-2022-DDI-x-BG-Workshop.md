@@ -6,7 +6,7 @@ Initial experiments were performed to synthesis the required starting materials 
 
 <img width="650" src="https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/assets/61669512/fc8c7bc5-fdf9-4f74-ac06-eebb32d945ce">
 
-**Figure 1. Compounds proposed for high school students to synthesis in the DDI x BG Workshop in 2022.**
+**Figure 1. Compounds proposed for high school students to synthesise in the DDI x BG Workshop in 2022.**
 
 ## Biological Evaluation
 
