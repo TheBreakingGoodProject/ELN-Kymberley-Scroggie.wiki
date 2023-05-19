@@ -1,6 +1,8 @@
+## Overview
+
 Mycetoma is 1 of 20 [neglected tropical disease](https://www.who.int/health-topics/neglected-tropical-diseases#tab=tab_1) that predominately affects impoverished communities. A prick of the skin while working in a field without shoes on is the typical route that allows entry of the foreign mycetoma causing bacteria and fungi into the body. Left untreated can mean amputation in worst case scenarios. Thankfully we have antibiotics that help with the treatment of actinomycetoma (mycetoma caused by bacteria). For eumycetoma (mycetoma caused by fungi) we aren’t so lucky with current medicines only having a 25-35% success rate. This is where Open Source Mycetoma is working to fill the gap. We endeavour to find new, viable and effective medicines for the treatment of eumycetoma.
 
 On average it can take 10-15 years for a drug to make it from the laboratory to the market! By following the principles of Open Science, we can speed up this process. By working openly and in collaboration with others around the world, we can generate knowledge, find solutions to problems and answers to our questions faster. By sharing all this openly, we also removed barriers to participation extending diversity in those who can contribute to solving some of the worlds most wicked problems. 
 
-
-[Open Source Mycetoma](https://github.com/OpenSourceMycetoma)
+## Current Status
+Open Source Mycetoma has a [GitHub](https://github.com/OpenSourceMycetoma) where all those involved come to share and discuss the latest findings. So far there are 6 series of molecule that are being explored. This ENL contains work that has contributed to Series 1 - Fenarimols and Series 2 - 2-aminothiazoles. Head over to the project pages for [Series 1](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-1) and [Series 2](https://github.com/TheBreakingGoodProject/ELN-Kymberley-Scroggie/wiki/Project:-Open-Source-Mycetoma-Series-2] for more information on their conception and the work in this ELN that has been contributed to them.
